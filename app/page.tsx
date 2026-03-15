@@ -1,12 +1,17 @@
-export default function Home() {
+import { getTranslations } from "next-intl/server";
+
+
+export default async function HomePage() {
+  const t = await getTranslations('HomePage');
+  
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
         <h1 className="text-5xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-7xl">
-          Shinto Yanagi
+          {t('title')}
         </h1>
         <p className="mt-4 text-2xl text-gray-600 dark:text-gray-300">
-          Software Engineer, Open Source Enthusiast, and Tech Blogger.
+          {t('description')}
         </p>
       </main>
     </div>
