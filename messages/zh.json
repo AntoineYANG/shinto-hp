@@ -1,6 +1,6 @@
 {
-  "Home": {
-    "title": "欢迎",
-    "description": "这是我的主页"
+  "HomePage": {
+    "title": "杨 振东",
+    "description": "软件工程师，开源爱好者，技术博客作者。"
   }
 }
