@@ -14,5 +14,38 @@
       "projects": "查看项目",
       "research": "研究"
     }
+  },
+  "Projects": {
+    "title": "项目",
+    "label": {
+      "title": "项目名称",
+      "description": "简介",
+      "tech_stack": "技术栈"
+    },
+    "item": {
+      "0": {
+        "name": "Graphic Walker",
+        "description": "Graphic Walker 是一个开源的可视化分析组件，被设计为可嵌入的 Tableau 替代方案。它允许用户通过拖拽式界面进行探索性数据分析，并根据所选择的字段自动生成数据可视化。",
+        "tech_stack": "React, Typescript, Vega-Lite",
+        "github": "https://github.com/Kanaries/graphic-walker",
+        "image_src": "/images/gw.png"
+      },
+      "1": {
+        "name": "RATH",
+        "description": "Rath 是一个用于自动化数据探索与可视化的开源平台。\n它结合了交互式可视化与自动洞察发现，帮助用户探索数据集并识别模式、相关性以及潜在的因果关系。\n该系统将自动化分析与交互式仪表板相结合，从而简化探索性数据分析的工作流程。",
+        "tech_stack": "React, Typescript, Vega-Lite",
+        "github": "https://github.com/Kanaries/rath",
+        "image_src": "/images/rath.png"
+      }
+    }
+  },
+  "Research": {
+    "title": "研究",
+    "interests": "研究方向",
+    "ri": {
+      "1": "自然语言处理 / ",
+      "2": "数据可视化 / ",
+      "3": "人机交互"
+    }
   }
 }

@@ -16,10 +16,36 @@
     }
   },
   "Projects": {
-    "title": "Projects"
+    "title": "Projects",
+    "label": {
+      "title": "Project Title",
+      "description": "Description",
+      "tech_stack": "Tech Stack"
+    },
+    "item": {
+      "0": {
+        "name": "Graphic Walker",
+        "description": "Graphic Walker is an open-source visual analytics component designed as an embeddable alternative to Tableau. It allows users to perform exploratory data analysis through a drag-and-drop interface and automatically generates visualizations based on selected fields.",
+        "tech_stack": "React, Typescript, Vega-Lite, Tailwind CSS",
+        "github": "https://github.com/Kanaries/graphic-walker",
+        "image_src": "/images/gw.png"
+      },
+      "1": {
+        "name": "RATH",
+        "description": "Rath is an open-source platform for automated data exploration and visualization.\nIt combines interactive visualization with automated insight discovery, helping users explore datasets and identify patterns, correlations, and causal relationships.\nThe system integrates automated analytics with interactive dashboards to simplify the workflow of exploratory data analysis.",
+        "tech_stack": "React, Typescript, Vega-Lite",
+        "github": "https://github.com/Kanaries/rath",
+        "image_src": "/images/rath.png"
+      }
+    }
   },
   "Research": {
     "title": "Research",
-    "interests": "Research Interests"
+    "interests": "Research Interests",
+    "ri": {
+      "1": "Natural Language Processing / ",
+      "2": "Data Visualization / ",
+      "3": "Human-computer Interaction"
+    }
   }
 }

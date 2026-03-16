@@ -14,5 +14,38 @@
       "projects": "プロジェクトを見る",
       "research": "研究"
     }
+  },
+  "Projects": {
+    "title": "プロジェクト",
+    "label": {
+      "title": "プロジェクト名",
+      "description": "概要",
+      "tech_stack": "技術スタック"
+    },
+    "item": {
+      "0": {
+        "name": "Graphic Walker",
+        "description": "Graphic Walker は、Tableau の代替として設計されたオープンソースのビジュアル分析コンポーネントです。ドラッグ＆ドロップのインターフェースを通じて探索的データ分析を行うことができ、選択したフィールドに基づいて自動的に可視化を生成します。",
+        "tech_stack": "React, Typescript, Vega-Lite, Tailwind CSS",
+        "github": "https://github.com/Kanaries/graphic-walker",
+        "image_src": "/images/gw.png"
+      },
+      "1": {
+        "name": "RATH",
+        "description": "Rath は、データの自動探索と可視化のためのオープンソースプラットフォームです。\nインタラクティブな可視化と自動インサイト発見を組み合わせ、ユーザーがデータセットを探索し、パターン・相関・因果関係を特定できるようにします。\nこのシステムは、自動分析とインタラクティブなダッシュボードを統合し、探索的データ分析のワークフローを簡素化します。",
+        "tech_stack": "React, Typescript, Vega-Lite",
+        "github": "https://github.com/Kanaries/rath",
+        "image_src": "/images/rath.png"
+      }
+    }
+  },
+  "Research": {
+    "title": "研究",
+    "interests": "研究分野",
+    "ri": {
+      "1": "自然言語処理 / ",
+      "2": "データ可視化 / ",
+      "3": "ヒューマン・コンピュータ・インタラクション"
+    }
   }
 }

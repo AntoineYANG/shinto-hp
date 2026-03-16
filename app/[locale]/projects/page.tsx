@@ -1,7 +1,9 @@
+import Link from "next/link";
 import { getTranslations } from "next-intl/server";
+import Image from "next/image";
 
 
-const projectCount = 3;
+const projectCount = 2;
 
 export default async function ProjectsPage() {
   const t = await getTranslations('Projects');
@@ -16,38 +18,44 @@ export default async function ProjectsPage() {
         </div>
         <div className="w-full py-12">
           {new Array(projectCount).fill(0).map((_, i) => (
-            <dl key={i} className="w-full mb-6 px-4 lg:px-12 py-6 lg:py-10 shadow rounded-2xl">
-              <dt>
-                Project title
-              </dt>
-              <dd>
-                {t(`item.${i}.name`)}
-              </dd>
-              <dt>
-                Description
-              </dt>
-              <dd>
-                {t(`item.${i}.description`)}
-              </dd>
-              <dt>
-                Tech stack
-              </dt>
-              <dd>
-                {t(`item.${i}.tech stack`)}
-              </dd>
-              <dt>
-                GitHub
-              </dt>
-              <dd>
-                {t(`item.${i}.github`)}
-              </dd>
-              <dt>
-                Demo
-              </dt>
-              <dd>
-                {t(`item.${i}.demo`)}
-              </dd>
-            </dl>
+            <div key={i} className="w-full mb-6 px-4 lg:px-12 py-6 lg:py-10 shadow rounded-2xl flex flex-col lg:flex-row items-center lg:items-start space-y-6 lg:space-y-0 space-x-0 lg:space-x-12">
+              <Image
+                src={t(`item.${i}.image_src`)}
+                width={300}
+                height={200}
+                alt={t(`item.${i}.name`)}
+                className="flex-none"
+                draggable={false}
+              />
+              <dl className="space-y-2">
+                <dt className="text-gray-600 dark:text-gray-300">
+                  {t('label.title')}
+                </dt>
+                <dd className="text-gray-800 dark:text-gray-100">
+                  {t(`item.${i}.name`)}
+                </dd>
+                <dt className="text-gray-600 dark:text-gray-300">
+                  {t('label.description')}
+                </dt>
+                <dd className="text-gray-700 dark:text-gray-200">
+                  {t(`item.${i}.description`)}
+                </dd>
+                <dt className="text-gray-600 dark:text-gray-300">
+                  {t('label.tech_stack')}
+                </dt>
+                <dd className="text-gray-700 dark:text-gray-200">
+                  {t(`item.${i}.tech_stack`)}
+                </dd>
+                <dt className="text-gray-600 dark:text-gray-300">
+                  GitHub
+                </dt>
+                <dd className="text-gray-700 dark:text-gray-200">
+                  <Link href={t(`item.${i}.github`)} className="hover:underline">
+                    {t(`item.${i}.github`)}
+                  </Link>
+                </dd>
+              </dl>
+            </div>
           ))}
         </div>
       </main>

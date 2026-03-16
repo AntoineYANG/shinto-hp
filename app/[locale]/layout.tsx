@@ -4,6 +4,7 @@ import Link from "next/link";
 import { NextIntlClientProvider } from "next-intl";
 
 import "../globals.css";
+import LangSwitch from "@/components/lang-switch";
 
 
 const geistSans = Geist({
@@ -46,21 +47,7 @@ export default async function LocaleLayout({
           {/* right */}
           <div className="flex-none">
             {/* i18n */}
-            <Link href="/en" className="text-gray-500 hover:text-gray-900">
-              EN
-            </Link>
-            <span className="mx-2">|</span>
-            <Link href="/ja" className="text-gray-500 hover:text-gray-900">
-              JA
-            </Link>
-            <span className="mx-2">|</span>
-            <Link href="/zh/cn" className="text-gray-500 hover:text-gray-900">
-              ZH
-            </Link>
-            <span className="mx-2">|</span>
-            <Link href="/ar" className="text-gray-500 hover:text-gray-900">
-              AR
-            </Link>
+            <LangSwitch />
           </div>
         </nav>
         <div className="flex-1 flex flex-col overflow-y-scroll scrollbar-invisible">

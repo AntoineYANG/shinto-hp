@@ -1,6 +1,6 @@
 import { defineRouting } from 'next-intl/routing';
 
-import { defaultLocale, locales } from './config';
+import { defaultLocale, localePrefixes, locales } from './config';
 
 export const routing = defineRouting({
   // A list of all locales that are supported
@@ -9,10 +9,6 @@ export const routing = defineRouting({
   defaultLocale,
   localePrefix: {
     mode: 'always',
-    prefixes: {
-      'en-US': '/en',
-      'ja-JP': '/ja',
-      'zh-CN': '/zh/cn',
-    },
+    prefixes: localePrefixes,
   }
 });

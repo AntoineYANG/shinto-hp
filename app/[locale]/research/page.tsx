@@ -12,17 +12,18 @@ export default async function ResearchPage() {
           <h1 className="w-full py-[1em] text-2xl lg:text-6xl font-bold tracking-tight text-gray-900 dark:text-white">
             {t('title')}
           </h1>
-          <h2 className="hidden">
-            Hero
-          </h2>
-          <p className="w-full mt-4 text-gray-600 dark:text-gray-300">
-            {t('interests')}
-          </p>
-          <p className="w-full mt-12 text-gray-900 dark:text-gray-50">
-            Natural language processing /
-            Data Visualization /
-            Human-computer interaction
-          </p>
+          <div className="w-full">
+            <h2 className="w-full mt-4 text-lg lg:text-2xl text-gray-600 dark:text-gray-300">
+              {t('interests')}
+            </h2>
+            <p className="w-full mt-8 xl:text-lg text-gray-700 dark:text-gray-200">
+              {t('ri.1')}
+              <br className="lg:hidden" />
+              {t('ri.2')}
+              <br className="lg:hidden" />
+              {t('ri.3')}
+            </p>
+          </div>
         </div>
       </main>
     </div>
