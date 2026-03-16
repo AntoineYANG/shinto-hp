@@ -7,4 +7,12 @@ export const routing = defineRouting({
   locales,
   // Used when no locale matches
   defaultLocale,
+  localePrefix: {
+    mode: 'always',
+    prefixes: {
+      'en-US': '/en',
+      'ja-JP': '/ja',
+      'zh-CN': '/zh/cn',
+    },
+  }
 });

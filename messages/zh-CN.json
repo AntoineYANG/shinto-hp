@@ -1,0 +1,18 @@
+{
+  "HomePage": {
+    "hero": {
+      "title": "Shinto Yanagi",
+      "description": {
+        "1": "软件工程师，",
+        "2": "开源爱好者，",
+        "3": "信息工程硕士研究生。"
+      },
+      "intro": "致力于构建交互式 Web 系统与智能工具。",
+      "outro": "目前正在研究大语言模型。"
+    },
+    "quick_links": {
+      "projects": "查看项目",
+      "research": "研究"
+    }
+  }
+}

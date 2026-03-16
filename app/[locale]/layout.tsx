@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Link from "next/link";
 import { NextIntlClientProvider } from "next-intl";
 
 import "../globals.css";
-import Link from "next/link";
 
 
 const geistSans = Geist({
@@ -31,14 +31,14 @@ export default async function LocaleLayout({
   const { locale } = await params;
 
   return (
-    <html lang={locale}>
+    <html lang={locale}  dir={locale === "ar" ? "rtl" : "ltr"}>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased h-screen overflow-hidden flex flex-col`}
       >
-        <nav className="w-full flex-none p-4 flex space-x-4">
+        <nav className="w-full flex-none p-4 flex space-x-4" dir="ltr">
           {/* left */}
           <div className="flex-none">
-            <Link href="/" className="text-gray-900 font-bold">
+            <Link href="/" className="text-gray-900 dark:text-white font-bold">
               Shinto Yanagi
             </Link>
           </div>
@@ -54,12 +54,16 @@ export default async function LocaleLayout({
               JA
             </Link>
             <span className="mx-2">|</span>
-            <Link href="/zh" className="text-gray-500 hover:text-gray-900">
+            <Link href="/zh/cn" className="text-gray-500 hover:text-gray-900">
               ZH
+            </Link>
+            <span className="mx-2">|</span>
+            <Link href="/ar" className="text-gray-500 hover:text-gray-900">
+              AR
             </Link>
           </div>
         </nav>
-        <div className="flex-1 flex flex-col">
+        <div className="flex-1 flex flex-col overflow-y-scroll scrollbar-invisible">
           <NextIntlClientProvider>{children}</NextIntlClientProvider>
         </div>
       </body>

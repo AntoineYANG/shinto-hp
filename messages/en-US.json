@@ -1,0 +1,25 @@
+{
+  "HomePage": {
+    "hero": {
+      "title": "Shinto Yanagi",
+      "description": {
+        "1": "Software Engineer, ",
+        "2": "Open-Source Enthusiast, ",
+        "3": "and M.S. Student in Informatics."
+      },
+      "intro": "Building interactive web systems and intelligent tools.",
+      "outro": "Currently researching large language models."
+    },
+    "quick_links": {
+      "projects": "View Projects",
+      "research": "Research"
+    }
+  },
+  "Projects": {
+    "title": "Projects"
+  },
+  "Research": {
+    "title": "Research",
+    "interests": "Research Interests"
+  }
+}
